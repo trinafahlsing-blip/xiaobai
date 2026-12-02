@@ -1,0 +1,15 @@
+{
+    "display_name": "妮妮绘图扩展",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "dist/host/plugin.js",
+    "css": "style.css",
+    "author": "biex",
+    "version": "3.3.0-nini.1",
+    "homePage": "https://github.com/trinafahlsing-blip/xiaobai",
+    "generate_interceptor": "xiaobaixGenerateInterceptor",
+    "hooks": {
+        "activate": "activate"
+    }
+}
